@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-11-23",
   "competitions": {
     "Régionale 3": {
       "journees": 18,
       "rencontres": 90,
-      "joues": 35,
+      "joues": 40,
       "scoresIgnores": [],
       "sansCorrespondance": [],
       "classement": 10,
@@ -13,44 +13,44 @@
           "club": "AS Penne St Sylvestre",
           "position": 1,
           "stats": {
-            "id": 111128139,
+            "id": 113501529,
             "regulationPointsTerrain": null,
-            "pointTerrain": 29,
-            "joues": 7,
-            "gagnes": 6,
+            "pointTerrain": 33,
+            "joues": 8,
+            "gagnes": 7,
             "nuls": 1,
             "perdus": 0,
-            "pointsDeMarqueAcquis": 242,
-            "pointsDeMarqueConcedes": 88,
-            "goalAverage": 154,
+            "pointsDeMarqueAcquis": 259,
+            "pointsDeMarqueConcedes": 95,
+            "goalAverage": 164,
             "essaiMarques": null,
             "essaiConcedes": null,
             "bonusOffensif": 3,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-16T02:13:39.643Z",
-            "updatedAt": "2026-11-16T02:13:39.625Z"
+            "createdAt": "2026-11-23T02:17:53.296Z",
+            "updatedAt": "2026-11-23T02:17:53.281Z"
           }
         },
         {
           "club": "La Brede Rugby",
           "position": 1,
           "stats": {
-            "id": 111128152,
+            "id": 113501530,
             "regulationPointsTerrain": null,
-            "pointTerrain": 29,
-            "joues": 7,
-            "gagnes": 6,
+            "pointTerrain": 33,
+            "joues": 8,
+            "gagnes": 7,
             "nuls": 0,
             "perdus": 1,
-            "pointsDeMarqueAcquis": 327,
-            "pointsDeMarqueConcedes": 100,
-            "goalAverage": 227,
+            "pointsDeMarqueAcquis": 346,
+            "pointsDeMarqueConcedes": 112,
+            "goalAverage": 234,
             "essaiMarques": null,
             "essaiConcedes": null,
             "bonusOffensif": 4,
             "bonusDefensif": 1,
-            "createdAt": "2026-11-16T02:13:39.652Z",
-            "updatedAt": "2026-11-16T02:13:39.634Z"
+            "createdAt": "2026-11-23T02:17:53.302Z",
+            "updatedAt": "2026-11-23T02:17:53.291Z"
           }
         }
       ],
@@ -70,7 +70,7 @@
           "club": "Lons Section Paloise Rugby Feminin",
           "position": 1,
           "stats": {
-            "id": 111127755,
+            "id": 113570927,
             "regulationPointsTerrain": null,
             "pointTerrain": 25,
             "joues": 5,
@@ -84,15 +84,15 @@
             "essaiConcedes": null,
             "bonusOffensif": 5,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-16T02:13:36.791Z",
-            "updatedAt": "2026-11-16T02:13:36.774Z"
+            "createdAt": "2026-11-23T11:40:42.322Z",
+            "updatedAt": "2026-11-23T11:40:42.308Z"
           }
         },
         {
           "club": "Toulouse UC",
           "position": 2,
           "stats": {
-            "id": 111127758,
+            "id": 113570931,
             "regulationPointsTerrain": null,
             "pointTerrain": 22,
             "joues": 5,
@@ -106,8 +106,8 @@
             "essaiConcedes": null,
             "bonusOffensif": 4,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-16T02:13:36.794Z",
-            "updatedAt": "2026-11-16T02:13:36.776Z"
+            "createdAt": "2026-11-23T11:40:42.328Z",
+            "updatedAt": "2026-11-23T11:40:42.318Z"
           }
         }
       ],
@@ -125,7 +125,7 @@
           "club": "Ras Brejac Rugby La Brede Fed2 Feminines A XV",
           "position": 1,
           "stats": {
-            "id": 111132105,
+            "id": 113693162,
             "regulationPointsTerrain": null,
             "pointTerrain": 15,
             "joues": 3,
@@ -139,15 +139,15 @@
             "essaiConcedes": null,
             "bonusOffensif": 3,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-16T02:14:14.440Z",
-            "updatedAt": "2026-11-16T02:14:14.426Z"
+            "createdAt": "2026-11-23T16:11:05.537Z",
+            "updatedAt": "2026-11-23T16:11:05.525Z"
           }
         },
         {
           "club": "Aytre Rugby",
           "position": 2,
           "stats": {
-            "id": 111132113,
+            "id": 113693163,
             "regulationPointsTerrain": null,
             "pointTerrain": 13,
             "joues": 4,
@@ -161,8 +161,8 @@
             "essaiConcedes": null,
             "bonusOffensif": 1,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-16T02:14:14.445Z",
-            "updatedAt": "2026-11-16T02:14:14.434Z"
+            "createdAt": "2026-11-23T16:11:05.539Z",
+            "updatedAt": "2026-11-23T16:11:05.536Z"
           }
         }
       ],
