@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "competitions": {
     "Régionale 3": {
       "journees": 18,
@@ -13,7 +13,7 @@
           "club": "AS Penne St Sylvestre",
           "position": 1,
           "stats": {
-            "id": 113501529,
+            "id": 116197681,
             "regulationPointsTerrain": null,
             "pointTerrain": 33,
             "joues": 8,
@@ -27,15 +27,15 @@
             "essaiConcedes": null,
             "bonusOffensif": 3,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-23T02:17:53.296Z",
-            "updatedAt": "2026-11-23T02:17:53.281Z"
+            "createdAt": "2026-11-30T02:21:50.219Z",
+            "updatedAt": "2026-11-30T02:21:50.210Z"
           }
         },
         {
           "club": "La Brede Rugby",
           "position": 1,
           "stats": {
-            "id": 113501530,
+            "id": 116197684,
             "regulationPointsTerrain": null,
             "pointTerrain": 33,
             "joues": 8,
@@ -49,8 +49,8 @@
             "essaiConcedes": null,
             "bonusOffensif": 4,
             "bonusDefensif": 1,
-            "createdAt": "2026-11-23T02:17:53.302Z",
-            "updatedAt": "2026-11-23T02:17:53.291Z"
+            "createdAt": "2026-11-30T02:21:50.223Z",
+            "updatedAt": "2026-11-30T02:21:50.214Z"
           }
         }
       ],
@@ -59,9 +59,10 @@
     "Fédérale 1 Féminine": {
       "journees": 14,
       "rencontres": 56,
-      "joues": 26,
+      "joues": 29,
       "scoresIgnores": [
-        "J1 Ras Stado Tpr-ibos : publié 0-0 par la FFR, non recopié"
+        "J1 Ras Stado Tpr-ibos : publié 0-0 par la FFR, non recopié",
+        "J5 Toulouse Cheminots Marengo S : publié 0-0 par la FFR, non recopié"
       ],
       "sansCorrespondance": [],
       "classement": 8,
@@ -70,44 +71,44 @@
           "club": "Lons Section Paloise Rugby Feminin",
           "position": 1,
           "stats": {
-            "id": 113570927,
+            "id": 116197294,
             "regulationPointsTerrain": null,
-            "pointTerrain": 25,
-            "joues": 5,
-            "gagnes": 5,
+            "pointTerrain": 30,
+            "joues": 6,
+            "gagnes": 6,
             "nuls": 0,
             "perdus": 0,
-            "pointsDeMarqueAcquis": 191,
-            "pointsDeMarqueConcedes": 42,
-            "goalAverage": 149,
+            "pointsDeMarqueAcquis": 234,
+            "pointsDeMarqueConcedes": 47,
+            "goalAverage": 187,
             "essaiMarques": null,
             "essaiConcedes": null,
-            "bonusOffensif": 5,
+            "bonusOffensif": 6,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-23T11:40:42.322Z",
-            "updatedAt": "2026-11-23T11:40:42.308Z"
+            "createdAt": "2026-11-30T02:21:47.543Z",
+            "updatedAt": "2026-11-30T02:21:47.532Z"
           }
         },
         {
-          "club": "Toulouse UC",
+          "club": "Entente Sp Bruges Blanquefort",
           "position": 2,
           "stats": {
-            "id": 113570931,
+            "id": 116197300,
             "regulationPointsTerrain": null,
-            "pointTerrain": 22,
-            "joues": 5,
-            "gagnes": 4,
+            "pointTerrain": 25,
+            "joues": 7,
+            "gagnes": 5,
             "nuls": 1,
-            "perdus": 0,
-            "pointsDeMarqueAcquis": 172,
-            "pointsDeMarqueConcedes": 47,
-            "goalAverage": 125,
+            "perdus": 1,
+            "pointsDeMarqueAcquis": 174,
+            "pointsDeMarqueConcedes": 95,
+            "goalAverage": 79,
             "essaiMarques": null,
             "essaiConcedes": null,
-            "bonusOffensif": 4,
+            "bonusOffensif": 3,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-23T11:40:42.328Z",
-            "updatedAt": "2026-11-23T11:40:42.318Z"
+            "createdAt": "2026-11-30T02:21:47.547Z",
+            "updatedAt": "2026-11-30T02:21:47.535Z"
           }
         }
       ],
@@ -125,7 +126,7 @@
           "club": "Ras Brejac Rugby La Brede Fed2 Feminines A XV",
           "position": 1,
           "stats": {
-            "id": 113693162,
+            "id": 116201645,
             "regulationPointsTerrain": null,
             "pointTerrain": 15,
             "joues": 3,
@@ -139,30 +140,30 @@
             "essaiConcedes": null,
             "bonusOffensif": 3,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-23T16:11:05.537Z",
-            "updatedAt": "2026-11-23T16:11:05.525Z"
+            "createdAt": "2026-11-30T02:22:26.348Z",
+            "updatedAt": "2026-11-30T02:22:26.338Z"
           }
         },
         {
           "club": "Aytre Rugby",
           "position": 2,
           "stats": {
-            "id": 113693163,
+            "id": 116201656,
             "regulationPointsTerrain": null,
             "pointTerrain": 13,
             "joues": 4,
             "gagnes": 3,
             "nuls": 0,
             "perdus": 1,
-            "pointsDeMarqueAcquis": 68,
+            "pointsDeMarqueAcquis": 96,
             "pointsDeMarqueConcedes": 66,
-            "goalAverage": 2,
+            "goalAverage": 30,
             "essaiMarques": null,
             "essaiConcedes": null,
             "bonusOffensif": 1,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-23T16:11:05.539Z",
-            "updatedAt": "2026-11-23T16:11:05.536Z"
+            "createdAt": "2026-11-30T02:22:26.380Z",
+            "updatedAt": "2026-11-30T02:22:26.345Z"
           }
         }
       ],
@@ -170,7 +171,8 @@
     }
   },
   "alertes": [
-    "Fédérale 1 Féminine : J1 Ras Stado Tpr-ibos : publié 0-0 par la FFR, non recopié"
+    "Fédérale 1 Féminine : J1 Ras Stado Tpr-ibos : publié 0-0 par la FFR, non recopié",
+    "Fédérale 1 Féminine : J5 Toulouse Cheminots Marengo S : publié 0-0 par la FFR, non recopié"
   ],
   "renommages": 0,
   "stadesAjoutes": [],
