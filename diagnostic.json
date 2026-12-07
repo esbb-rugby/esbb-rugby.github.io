@@ -1,56 +1,56 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "competitions": {
     "Régionale 3": {
       "journees": 18,
       "rencontres": 90,
-      "joues": 40,
+      "joues": 45,
       "scoresIgnores": [],
       "sansCorrespondance": [],
       "classement": 10,
       "classementBrut": [
         {
-          "club": "AS Penne St Sylvestre",
-          "position": 1,
-          "stats": {
-            "id": 116197681,
-            "regulationPointsTerrain": null,
-            "pointTerrain": 33,
-            "joues": 8,
-            "gagnes": 7,
-            "nuls": 1,
-            "perdus": 0,
-            "pointsDeMarqueAcquis": 259,
-            "pointsDeMarqueConcedes": 95,
-            "goalAverage": 164,
-            "essaiMarques": null,
-            "essaiConcedes": null,
-            "bonusOffensif": 3,
-            "bonusDefensif": 0,
-            "createdAt": "2026-11-30T02:21:50.219Z",
-            "updatedAt": "2026-11-30T02:21:50.210Z"
-          }
-        },
-        {
           "club": "La Brede Rugby",
           "position": 1,
           "stats": {
-            "id": 116197684,
+            "id": 119229835,
             "regulationPointsTerrain": null,
-            "pointTerrain": 33,
-            "joues": 8,
-            "gagnes": 7,
+            "pointTerrain": 37,
+            "joues": 9,
+            "gagnes": 8,
             "nuls": 0,
             "perdus": 1,
-            "pointsDeMarqueAcquis": 346,
-            "pointsDeMarqueConcedes": 112,
-            "goalAverage": 234,
+            "pointsDeMarqueAcquis": 366,
+            "pointsDeMarqueConcedes": 126,
+            "goalAverage": 240,
             "essaiMarques": null,
             "essaiConcedes": null,
             "bonusOffensif": 4,
             "bonusDefensif": 1,
-            "createdAt": "2026-11-30T02:21:50.223Z",
-            "updatedAt": "2026-11-30T02:21:50.214Z"
+            "createdAt": "2026-12-07T16:11:12.300Z",
+            "updatedAt": "2026-12-07T16:11:12.282Z"
+          }
+        },
+        {
+          "club": "SC Saint Aubin",
+          "position": 1,
+          "stats": {
+            "id": 119229839,
+            "regulationPointsTerrain": null,
+            "pointTerrain": 37,
+            "joues": 9,
+            "gagnes": 8,
+            "nuls": 1,
+            "perdus": 0,
+            "pointsDeMarqueAcquis": 295,
+            "pointsDeMarqueConcedes": 142,
+            "goalAverage": 153,
+            "essaiMarques": null,
+            "essaiConcedes": null,
+            "bonusOffensif": 3,
+            "bonusDefensif": 0,
+            "createdAt": "2026-12-07T16:11:12.308Z",
+            "updatedAt": "2026-12-07T16:11:12.294Z"
           }
         }
       ],
@@ -59,10 +59,11 @@
     "Fédérale 1 Féminine": {
       "journees": 14,
       "rencontres": 56,
-      "joues": 29,
+      "joues": 32,
       "scoresIgnores": [
         "J1 Ras Stado Tpr-ibos : publié 0-0 par la FFR, non recopié",
-        "J5 Toulouse Cheminots Marengo S : publié 0-0 par la FFR, non recopié"
+        "J5 Toulouse Cheminots Marengo S : publié 0-0 par la FFR, non recopié",
+        "J6 US Dax Rugby : publié 0-0 par la FFR, non recopié"
       ],
       "sansCorrespondance": [],
       "classement": 8,
@@ -71,29 +72,29 @@
           "club": "Lons Section Paloise Rugby Feminin",
           "position": 1,
           "stats": {
-            "id": 116197294,
+            "id": 119056497,
             "regulationPointsTerrain": null,
-            "pointTerrain": 30,
-            "joues": 6,
-            "gagnes": 6,
+            "pointTerrain": 35,
+            "joues": 7,
+            "gagnes": 7,
             "nuls": 0,
             "perdus": 0,
-            "pointsDeMarqueAcquis": 234,
-            "pointsDeMarqueConcedes": 47,
-            "goalAverage": 187,
+            "pointsDeMarqueAcquis": 258,
+            "pointsDeMarqueConcedes": 54,
+            "goalAverage": 204,
             "essaiMarques": null,
             "essaiConcedes": null,
-            "bonusOffensif": 6,
+            "bonusOffensif": 7,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-30T02:21:47.543Z",
-            "updatedAt": "2026-11-30T02:21:47.532Z"
+            "createdAt": "2026-12-07T02:21:57.484Z",
+            "updatedAt": "2026-12-07T02:21:57.471Z"
           }
         },
         {
           "club": "Entente Sp Bruges Blanquefort",
           "position": 2,
           "stats": {
-            "id": 116197300,
+            "id": 119056505,
             "regulationPointsTerrain": null,
             "pointTerrain": 25,
             "joues": 7,
@@ -107,8 +108,8 @@
             "essaiConcedes": null,
             "bonusOffensif": 3,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-30T02:21:47.547Z",
-            "updatedAt": "2026-11-30T02:21:47.535Z"
+            "createdAt": "2026-12-07T02:21:57.495Z",
+            "updatedAt": "2026-12-07T02:21:57.482Z"
           }
         }
       ],
@@ -117,7 +118,7 @@
     "Fédérale 2 Féminine": {
       "journees": 14,
       "rencontres": 42,
-      "joues": 12,
+      "joues": 15,
       "scoresIgnores": [],
       "sansCorrespondance": [],
       "classement": 7,
@@ -126,44 +127,44 @@
           "club": "Ras Brejac Rugby La Brede Fed2 Feminines A XV",
           "position": 1,
           "stats": {
-            "id": 116201645,
+            "id": 119060836,
             "regulationPointsTerrain": null,
-            "pointTerrain": 15,
-            "joues": 3,
-            "gagnes": 3,
+            "pointTerrain": 20,
+            "joues": 4,
+            "gagnes": 4,
             "nuls": 0,
             "perdus": 0,
-            "pointsDeMarqueAcquis": 198,
-            "pointsDeMarqueConcedes": 38,
-            "goalAverage": 160,
+            "pointsDeMarqueAcquis": 222,
+            "pointsDeMarqueConcedes": 48,
+            "goalAverage": 174,
             "essaiMarques": null,
             "essaiConcedes": null,
-            "bonusOffensif": 3,
+            "bonusOffensif": 4,
             "bonusDefensif": 0,
-            "createdAt": "2026-11-30T02:22:26.348Z",
-            "updatedAt": "2026-11-30T02:22:26.338Z"
+            "createdAt": "2026-12-07T02:22:37.515Z",
+            "updatedAt": "2026-12-07T02:22:37.506Z"
           }
         },
         {
-          "club": "Aytre Rugby",
+          "club": "Union Du Bassin Marmandais",
           "position": 2,
           "stats": {
-            "id": 116201656,
+            "id": 119060847,
             "regulationPointsTerrain": null,
-            "pointTerrain": 13,
+            "pointTerrain": 15,
             "joues": 4,
             "gagnes": 3,
             "nuls": 0,
             "perdus": 1,
-            "pointsDeMarqueAcquis": 96,
-            "pointsDeMarqueConcedes": 66,
-            "goalAverage": 30,
+            "pointsDeMarqueAcquis": 128,
+            "pointsDeMarqueConcedes": 46,
+            "goalAverage": 82,
             "essaiMarques": null,
             "essaiConcedes": null,
-            "bonusOffensif": 1,
-            "bonusDefensif": 0,
-            "createdAt": "2026-11-30T02:22:26.380Z",
-            "updatedAt": "2026-11-30T02:22:26.345Z"
+            "bonusOffensif": 2,
+            "bonusDefensif": 1,
+            "createdAt": "2026-12-07T02:22:37.522Z",
+            "updatedAt": "2026-12-07T02:22:37.512Z"
           }
         }
       ],
@@ -172,7 +173,8 @@
   },
   "alertes": [
     "Fédérale 1 Féminine : J1 Ras Stado Tpr-ibos : publié 0-0 par la FFR, non recopié",
-    "Fédérale 1 Féminine : J5 Toulouse Cheminots Marengo S : publié 0-0 par la FFR, non recopié"
+    "Fédérale 1 Féminine : J5 Toulouse Cheminots Marengo S : publié 0-0 par la FFR, non recopié",
+    "Fédérale 1 Féminine : J6 US Dax Rugby : publié 0-0 par la FFR, non recopié"
   ],
   "renommages": 0,
   "stadesAjoutes": [],
